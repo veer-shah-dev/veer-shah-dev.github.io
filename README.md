@@ -11,14 +11,14 @@ I'm Veer Shah, a B.Sc. IT student at LJ University in Ahmedabad, India. The site
 
 ## Where things live
 
-| What | File |
-| --- | --- |
-| Home / about page | `_pages/about.md` |
-| Project pages | `_projects/*.md` |
-| CV page content | `assets/json/resume.json` |
-| CV PDF download | `assets/pdf/Veer_CV.pdf` |
-| Email, GitHub, LinkedIn links | `_data/socials.yml` |
-| Site title, description, SEO settings | `_config.yml` |
+| What                                  | File                      |
+| ------------------------------------- | ------------------------- |
+| Home / about page                     | `_pages/about.md`         |
+| Project pages                         | `_projects/*.md`          |
+| CV page content                       | `assets/json/resume.json` |
+| CV PDF download                       | `assets/pdf/Veer_CV.pdf`  |
+| Email, GitHub, LinkedIn links         | `_data/socials.yml`       |
+| Site title, description, SEO settings | `_config.yml`             |
 
 ## Run it locally
 
