@@ -2,7 +2,7 @@
 layout: page
 title: Sentinel AI — Computer Vision Security System
 description: Real-time AI security system detecting weapons, suspicious behavior, and robbery gestures using YOLOv8, MediaPipe, Flask, MySQL, and Twilio WhatsApp alerts.
-img: assets/img/12.jpg
+img: assets/img/projects/sentinel-ai.jpg
 importance: 1
 category: Artificial Intelligence & Computer Vision
 giscus_comments: false

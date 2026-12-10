@@ -8,7 +8,7 @@ nav_order: 1
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_formal.jpg
   image_circular: true
   more_info: >
     <p><b>Ahmedabad, India</b></p>
