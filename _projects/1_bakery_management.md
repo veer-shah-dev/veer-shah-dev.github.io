@@ -4,7 +4,7 @@ title: Bakery Inventory & Order Management System
 description: Modular C-based management system with file-based persistence, customer tracking, and order entry.
 img: assets/img/projects/bakery-management.jpg
 importance: 2
-category: Software Engineering
+category: Early Projects
 giscus_comments: false
 ---
 

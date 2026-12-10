@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Software engineering projects, systems programming, and algorithms.
+description: Projects in applied AI, computer vision and software development, plus a few early C programs.
 nav: true
 nav_order: 2
-display_categories: [Artificial Intelligence & Computer Vision, Software Engineering, Games & Algorithms]
+display_categories: [Artificial Intelligence & Computer Vision, Early Projects]
 horizontal: false
 ---
 

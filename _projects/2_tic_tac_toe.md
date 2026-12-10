@@ -4,7 +4,7 @@ title: Terminal Tic-Tac-Toe Game
 description: Interactive two-player command-line Tic-Tac-Toe game with ASCII rendering and win-checking logic in C.
 img: assets/img/projects/tic-tac-toe.jpg
 importance: 2
-category: Games & Algorithms
+category: Early Projects
 giscus_comments: false
 ---
 
