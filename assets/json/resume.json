@@ -4,7 +4,7 @@
     "label": "B.Sc. IT student (Integrated M.Sc. IT program) | Applied AI & Computer Vision",
     "image": "",
     "email": "veershah2706@gmail.com",
-    "summary": "B.Sc. IT student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in applied AI, computer vision and full-stack development. Building Sentinel AI (computer vision) and Covemind (a multi-agent desktop assistant), leading the GreenRide team, and co-author of a research paper presented at ICMOTARSS-2026.",
+    "summary": "B.Sc. IT student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in applied AI, computer vision and full-stack development. Building Sentinel AI (computer vision) and my solo project Covemind (a multi-agent desktop assistant), leading the GreenRide team, and co-author of a research paper presented at ICMOTARSS-2026.",
     "location": {
       "city": "Ahmedabad",
       "region": "Gujarat",
@@ -27,9 +27,9 @@
     {
       "name": "LJ University",
       "position": "Intern, Website Management & Admissions Support",
-      "startDate": "2026-04-01",
-      "endDate": "2026-08-01",
-      "summary": "Internship under the LJ University website coordinator, between Semesters 4 and 5.",
+      "startDate": "2026",
+      "endDate": "2026",
+      "summary": "Summer 2026 internship (between Semesters 4 and 5), under the LJ University website coordinator.",
       "highlights": [
         "Updated content on the LJ University website and helped keep it running smoothly.",
         "Gave backend support for the website.",
@@ -302,9 +302,9 @@
     },
     {
       "name": "Covemind",
-      "description": "Local-first desktop AI assistant for Windows (beta, formerly \"JARVIS\").",
+      "description": "Personal solo project: a local-first desktop AI assistant for Windows (beta, formerly \"JARVIS\").",
       "highlights": [
-        "Chats with memory and helps with reminders, to-dos, files, web lookups and app control; asks permission before changing anything on the PC.",
+        "Solo project. Chats with memory and helps with reminders, to-dos, files, web lookups and app control; asks permission before changing anything on the PC.",
         "Multi-agent design: commander, memory, operator, refiner and security agents on a shared agent bus.",
         "Python FastAPI backend with an Electron + React desktop app; ChromaDB memory; API keys kept in Windows Credential Manager."
       ],

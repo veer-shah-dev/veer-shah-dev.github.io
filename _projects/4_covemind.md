@@ -8,7 +8,7 @@ category: Artificial Intelligence & Computer Vision
 giscus_comments: false
 ---
 
-**Status: beta (v0.9.3).** Windows 10/11. Formerly developed under the codename "JARVIS".
+**Status: beta (v0.9.3).** My personal solo project. Windows 10/11. Formerly developed under the codename "JARVIS".
 
 [Project website](https://veer-shah-dev.github.io/Covemind/) · [Source code on GitHub](https://github.com/veer-shah-dev/Covemind)
 

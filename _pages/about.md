@@ -31,7 +31,7 @@ I'm studying for a **B.Sc. in Information Technology** in the **Integrated M.Sc.
 **What I'm working on:**
 
 - **[Sentinel AI](/projects/3_sentinel_ai/)**: a computer-vision security system that watches a live webcam feed and raises alerts (work in progress).
-- **[Covemind](/projects/4_covemind/)**: a local-first desktop AI assistant for Windows, built with several cooperating agents (beta).
+- **[Covemind](/projects/4_covemind/)**: my solo project, a local-first desktop AI assistant for Windows built with several cooperating agents (beta).
 - **[GreenRide](/projects/5_greenride/)**: a campus ride-sharing web app; I lead the team.
 
 I co-authored the research paper *The Sentinel Rail-Grid* and presented it, along with a poster, at the **ICMOTARSS-2026** international conference at LJK University. I'm an **IEEE Student Member** and take part in IEEE Student Branch events at LJ University.
