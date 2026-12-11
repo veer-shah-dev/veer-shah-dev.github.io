@@ -1,30 +1,35 @@
 ---
 layout: page
 title: Sentinel AI — Computer Vision Security System
-description: Real-time AI security system detecting weapons, suspicious behavior, and robbery gestures using YOLOv8, MediaPipe, Flask, MySQL, and Twilio WhatsApp alerts.
+description: A computer-vision security system that watches a live webcam feed and raises alerts. Work in progress.
 img: assets/img/projects/sentinel-ai.jpg
 importance: 1
 category: Artificial Intelligence & Computer Vision
 giscus_comments: false
 ---
 
+**Status: work in progress.** [Source code on GitHub](https://github.com/veer-shah-dev/Sentinel-AI)
+
 ## Overview
 
-**Sentinel AI** is a real-time computer-vision security and threat-detection platform designed for instant automated detection and emergency response. It leverages state-of-the-art deep learning models (**YOLOv8** and **MediaPipe**) to detect concealed/visible weapons, suspicious behavioral patterns, and robbery gestures from live video streams.
+**Sentinel AI** watches a live webcam feed, detects people and possible threats, and sends alerts to a web dashboard as they happen. I'm building it as a tested portfolio project, and I'll record here which parts work and which are still being tested.
 
 ---
 
-## Key Features
+## What works and what's being tested
 
-- **Real-Time Threat Detection**: Leverages **YOLOv8** object detection and **MediaPipe** pose estimation for immediate identification of weapons, aggressive movements, and robbery gestures.
-- **Role-Based Incident Dashboard**: Developed a web dashboard using **Flask** and **MySQL** for managing civilian reports, incident logs, and law-enforcement access levels.
-- **Automated Multi-Channel Alerting**: Integrated **Twilio API** to dispatch real-time WhatsApp emergency alerts with captured evidence photos and threat-location routing to responders.
+| Feature                                     | Status                       |
+| ------------------------------------------- | ---------------------------- |
+| Live webcam preview in the browser          | Tested on my laptop          |
+| Alert when a person is detected             | Tested on my laptop          |
+| Weapon detection (YOLOv8)                   | In the code, being tested    |
+| Eye-contact check (MediaPipe)               | In the code, being tested    |
+| Camera-cover (tamper) detection             | In the code, being tested    |
+| Live alerts to a Flask dashboard (SSE)      | In the code                  |
 
 ---
 
-## Tech Stack & Architecture
+## Tech stack
 
-- **AI & Computer Vision**: Python, YOLOv8, MediaPipe, OpenCV, PyTorch
-- **Backend & Web**: Flask, MySQL, REST API
-- **Alerting & Communications**: Twilio API (WhatsApp Notifications & Incident Media Routing)
-- **Database & Tools**: MySQL, XAMPP, Git, Linux
+- **Computer vision:** Python, OpenCV, YOLOv8 (Ultralytics), MediaPipe
+- **Backend and dashboard:** Flask, Server-Sent Events (SSE)

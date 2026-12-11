@@ -5,7 +5,7 @@ permalink: /projects/
 description: Projects in applied AI, computer vision and software development, plus a few early C programs.
 nav: true
 nav_order: 2
-display_categories: [Artificial Intelligence & Computer Vision, Early Projects]
+display_categories: [Artificial Intelligence & Computer Vision, Web Development, Early Projects]
 horizontal: false
 ---
 

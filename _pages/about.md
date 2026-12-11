@@ -24,10 +24,16 @@ latest_posts:
   enabled: false
 ---
 
-I'm **Veer Shah**, a passionate Information Technology undergraduate student based in **Ahmedabad, India**, driven by a deep-rooted enthusiasm for artificial intelligence, computer vision, and full-stack software development. I specialize in **Python, PHP (Laravel 10), Flask, YOLOv8, MediaPipe, C/C++, and SQL**, dedicated to building practical, high-impact technology solutions.
+I'm **Veer Shah**, an Information Technology student in **Ahmedabad, India**, interested in **applied AI, computer vision and full-stack development**.
 
-I am pursuing my **Bachelor of Science in Information Technology (BSc. IT)** at **LJ University**, achieving an overall **CGPA of 9.32/10** and securing **1st Rank (Sem 3 & 4)** and **2nd Rank (Sem 1 & 2)** across the university.
+I'm studying for a **B.Sc. in Information Technology** in the **Integrated M.Sc. IT program at LJ University**, with a **CGPA of 9.32/10**. I ranked **1st in my batch in Semesters 3 and 4**, and 2nd in Semesters 1 and 2.
 
-My recent flagship project is **[Sentinel AI](/projects/)**, a real-time computer-vision security platform leveraging **YOLOv8** and **MediaPipe** for weapon, robbery gesture, and suspicious behavior detection with **Twilio WhatsApp incident alerting** and a **Flask/MySQL dashboard**. 
+**What I'm working on:**
 
-Feel free to explore my [Projects](/projects/), check out my interactive [CV](/cv/), or reach out to discuss software engineering and AI developer internship opportunities!
+- **[Sentinel AI](/projects/3_sentinel_ai/)**: a computer-vision security system that watches a live webcam feed and raises alerts (work in progress).
+- **[Covemind](/projects/4_covemind/)**: a local-first desktop AI assistant for Windows, built with several cooperating agents (beta).
+- **[GreenRide](/projects/5_greenride/)**: a campus ride-sharing web app; I lead the team.
+
+I co-authored the research paper *The Sentinel Rail-Grid* and presented it, along with a poster, at the **ICMOTARSS-2026** international conference at LJK University. I'm an **IEEE Student Member** and take part in IEEE Student Branch events at LJ University.
+
+Explore my [projects](/projects/), see my [CV](/cv/), or get in touch about internships in software development and AI.

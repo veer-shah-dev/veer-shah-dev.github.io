@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Veer Shah",
-    "label": "Software Developer & IT Student (1st Rank in Sem 3 & 4 | CGPA 9.32/10)",
+    "label": "B.Sc. IT student (Integrated M.Sc. IT program) | Applied AI & Computer Vision",
     "image": "",
     "email": "veershah2706@gmail.com",
-    "summary": "B.Sc. Information Technology student with a strong academic record (1st Rank in Sem 3 & 4 across university, CGPA 9.32/10) and hands-on experience developing full-stack web applications and AI/computer-vision technologies. Specialized in PHP, Laravel, Python, YOLOv8, MediaPipe, OpenCV, and multi-agent systems.",
+    "summary": "B.Sc. IT student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in applied AI, computer vision and full-stack development. Building Sentinel AI (computer vision) and Covemind (a multi-agent desktop assistant), leading the GreenRide team, and co-author of a research paper presented at ICMOTARSS-2026.",
     "location": {
       "city": "Ahmedabad",
       "region": "Gujarat",
@@ -23,17 +23,44 @@
       }
     ]
   },
-  "work": [],
-  "volunteer": [],
+  "work": [
+    {
+      "name": "LJ University",
+      "position": "Intern, Website Management & Admissions Support",
+      "startDate": "2026-04-01",
+      "endDate": "2026-08-01",
+      "summary": "Internship under the LJ University website coordinator, between Semesters 4 and 5.",
+      "highlights": [
+        "Updated content on the LJ University website and helped keep it running smoothly.",
+        "Gave backend support for the website.",
+        "Assisted with admission-related work at LJ Institute of Computer Applications (LJICA)."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "IEEE (Gujarat Section)",
+      "position": "Student Member",
+      "startDate": "2026-01-01",
+      "summary": "Student member through 2026; take part in IEEE Student Branch events at LJ University."
+    },
+    {
+      "organization": "ICRAECA-2025, LJ University & IFERP Academy",
+      "position": "Volunteer",
+      "startDate": "2025-01-24",
+      "endDate": "2025-01-25",
+      "summary": "Volunteered at the 2nd International Conference on Recent Advances in Engineering and Computer Applications."
+    }
+  ],
   "education": [
     {
       "institution": "LJ University",
       "area": "Information Technology",
-      "studyType": "Bachelor's in Information Technology (BSc. IT)",
+      "studyType": "B.Sc. in Information Technology (Integrated M.Sc. IT program)",
       "startDate": "2024-06-01",
       "endDate": "2027-05-31",
-      "score": "Overall CGPA: 9.32 / 10.0 (1st Rank Sem 3 & 4 | 2nd Rank Sem 1 & 2)",
-      "summary": "Honors & Achievements: Secured 1st Rank (Sem 3 & 4) and 2nd Rank (Sem 1 & 2) across the university. Specialized in full-stack web applications (PHP, Laravel 10, Flask) and AI/Computer-Vision technologies (YOLOv8, MediaPipe, OpenCV, PyTorch).",
+      "score": "CGPA: 9.32 / 10",
+      "summary": "Rank 1 in my batch (Integrated M.Sc. IT) in Semesters 3 and 4, and Rank 2 in Semesters 1 and 2. Best Project in class for Web Development Technology II (Semester 2).",
       "courses": [
         "Data Structures & Algorithms",
         "Artificial Intelligence & Machine Learning",
@@ -48,16 +75,28 @@
   ],
   "awards": [
     {
-      "title": "University Rank 1 (Sem 3 & 4)",
-      "date": "2025-06-01",
-      "awarder": "LJ University",
-      "summary": "Secured 1st Rank across the entire university in Semester 3 & 4."
+      "title": "Rank 1 in batch, Semesters 3 & 4",
+      "date": "2026-06-01",
+      "awarder": "LJ University (Integrated M.Sc. IT program, LJICA)",
+      "summary": "First rank in my batch in Winter 2025-26 (Sem 3) and Summer 2025-26 (Sem 4)."
     },
     {
-      "title": "University Rank 2 (Sem 1 & 2)",
-      "date": "2025-01-01",
-      "awarder": "LJ University",
-      "summary": "Secured 2nd Rank across the entire university in Semester 1 & 2."
+      "title": "Rank 2 in batch, Semesters 1 & 2",
+      "date": "2025-06-01",
+      "awarder": "LJ University (Integrated M.Sc. IT program, LJSCA)",
+      "summary": "Second rank in my batch in Winter 2024 (Sem 1) and Summer 2025 (Sem 2)."
+    },
+    {
+      "title": "Best Project in class, Web Development Technology II",
+      "date": "2025-05-01",
+      "awarder": "LJ University (LJSCA)",
+      "summary": "Project \"Rocking Avengers Endgame\" judged the best project in the class (Semester 2)."
+    },
+    {
+      "title": "Terminal Hunt 2026",
+      "date": "2026-10-01",
+      "awarder": "IEEE Student Branch, LJ University",
+      "summary": "Two-hour technical treasure hunt with coding, logic and cipher challenges. Certificate of Participation."
     },
     {
       "title": "Adobe University Hackathon 2026",
@@ -69,7 +108,13 @@
       "title": "CodeApex 2026",
       "date": "2026-08-08",
       "awarder": "IEEE Student Branch, LJ University",
-      "summary": "Two-hour team coding competition (teams of two)."
+      "summary": "Two-hour team coding competition. Certificate of Participation."
+    },
+    {
+      "title": "ARENA 2026 Techathon",
+      "date": "2026-08-08",
+      "awarder": "IMS Ahmedabad",
+      "summary": "Certificate of Participation."
     },
     {
       "title": "Tic Tech Toe '26",
@@ -78,9 +123,15 @@
       "summary": "Led a four-member team and submitted an idea and presentation in the online round. Certificate of Participation."
     },
     {
+      "title": "Technofest 2026",
+      "date": "2026-03-14",
+      "awarder": "Department of Computer Science, Ganpat University",
+      "summary": "Took part in two events: Idea Pitching / Start-up Pitch, and Web App Development Using AI Tools."
+    },
+    {
       "title": "Hackovate LJ 2025",
       "date": "2025-09-13",
-      "awarder": "LJ University",
+      "awarder": "LJites' Fetialis Aevum (LFA), LJK University",
       "summary": "36-hour AI hackathon held on 13–14 September 2025. Led a four-member team, \"404 Found\"."
     }
   ],
@@ -104,29 +155,94 @@
       "name": "Cybersecurity with Python",
       "date": "2025-01-01",
       "issuer": "Google"
+    },
+    {
+      "name": "Certificate Course in C Programming (scored 100%)",
+      "date": "2024-08-09",
+      "issuer": "Disha Computer Institute"
+    },
+    {
+      "name": "Certificate Course in C++ Programming (scored 100%)",
+      "date": "2024-11-07",
+      "issuer": "Disha Computer Institute"
+    },
+    {
+      "name": "AI, Data Analytics & Strategy Management, 2-day bootcamp",
+      "date": "2026-06-18",
+      "issuer": "Adani Institute of Digital Technology Management"
+    },
+    {
+      "name": "Smart AI, Safe AI: Responsible Use in the Digital Age (workshop)",
+      "date": "2026-05-29",
+      "issuer": "Ganpat University"
+    },
+    {
+      "name": "IEEE Venture Talks 2026 (webinar series, Days 2, 4, 6 and 7)",
+      "date": "2026-07-12",
+      "issuer": "IEEE Gujarat Section"
     }
   ],
-  "publications": [],
+  "publications": [
+    {
+      "name": "The Sentinel Rail-Grid: A Bi-Level AI-Vision and Long-Range RFID Framework for Autonomous Ticket Verification and Passenger Safety in High-Density Railway Networks",
+      "title": "The Sentinel Rail-Grid: A Bi-Level AI-Vision and Long-Range RFID Framework for Autonomous Ticket Verification and Passenger Safety in High-Density Railway Networks",
+      "publisher": "Co-author. Presented at ICMOTARSS-2026 (LJK University & IFERP Academy), not published.",
+      "releaseDate": "2026-03-06",
+      "summary": "Presented the paper online and a research poster with Dhvanit Shah. Main author: Prit Thakkar."
+    }
+  ],
   "skills": [
     {
       "name": "Languages",
       "level": "Advanced",
-      "keywords": ["PHP", "Python", "C++", "C", "JavaScript", "SQL", "PL/SQL"]
+      "keywords": [
+        "PHP",
+        "Python",
+        "C++",
+        "C",
+        "JavaScript",
+        "SQL",
+        "PL/SQL"
+      ]
     },
     {
       "name": "Frameworks & AI / Machine Learning",
       "level": "Advanced",
-      "keywords": ["Laravel 10", "Flask", "PyTorch", "YOLOv8", "MediaPipe", "OpenCV"]
+      "keywords": [
+        "Laravel 10",
+        "Flask",
+        "FastAPI",
+        "React",
+        "Node.js",
+        "PyTorch",
+        "YOLOv8",
+        "MediaPipe",
+        "OpenCV"
+      ]
     },
     {
       "name": "Databases & Tools",
       "level": "Intermediate",
-      "keywords": ["MySQL", "MongoDB", "SQL", "XAMPP", "Git", "GitHub", "Linux"]
+      "keywords": [
+        "MySQL",
+        "MongoDB",
+        "SQL",
+        "XAMPP",
+        "Git",
+        "GitHub",
+        "Linux"
+      ]
     },
     {
       "name": "Core Concepts",
       "level": "Advanced",
-      "keywords": ["Data Structures & Algorithms", "Database Management Systems", "Object-Oriented Programming", "Operating Systems", "Artificial Intelligence & Machine Learning"]
+      "keywords": [
+        "Data Structures & Algorithms",
+        "Database Management Systems",
+        "Object-Oriented Programming",
+        "Operating Systems",
+        "Artificial Intelligence & Machine Learning"
+      ]
     }
   ],
   "languages": [
@@ -146,42 +262,74 @@
   "interests": [
     {
       "name": "Artificial Intelligence & Computer Vision",
-      "keywords": ["YOLOv8", "MediaPipe", "OpenCV", "Object Detection", "Threat Alerting"]
+      "keywords": [
+        "YOLOv8",
+        "MediaPipe",
+        "OpenCV",
+        "Object Detection",
+        "Threat Alerting"
+      ]
     },
     {
       "name": "Full-Stack Web Development",
-      "keywords": ["PHP", "Laravel 10", "Flask", "MySQL", "REST APIs"]
+      "keywords": [
+        "PHP",
+        "Laravel 10",
+        "Flask",
+        "MySQL",
+        "REST APIs"
+      ]
     }
   ],
   "projects": [
     {
       "name": "Sentinel AI",
-      "description": "Real-time computer-vision security system for detecting weapons, suspicious behavior, and robbery gestures using YOLOv8, MediaPipe, Flask, MySQL, and Twilio WhatsApp alerts.",
+      "description": "Computer-vision security system that watches a live webcam feed and raises alerts. Work in progress.",
       "highlights": [
-        "Developed real-time computer-vision detection for weapons, suspicious behavior, and robbery gestures using YOLOv8 and MediaPipe.",
-        "Built a Flask-based role-based dashboard with MySQL for managing civilian, law-enforcement, and incident data.",
-        "Implemented automated threat-location routing and multi-channel alerting with evidence capture and WhatsApp notifications using Twilio."
+        "Raises an alert when a person is detected on the live webcam feed (tested on a laptop webcam).",
+        "Code includes YOLOv8 weapon detection, MediaPipe eye-contact checks and camera-cover (tamper) detection; testing of these is in progress.",
+        "Alerts stream live to a Flask web dashboard using Server-Sent Events."
       ],
-      "keywords": ["Python", "Flask", "YOLOv8", "MediaPipe", "MySQL", "Twilio"],
+      "keywords": [
+        "Python",
+        "Flask",
+        "YOLOv8",
+        "MediaPipe",
+        "OpenCV"
+      ],
+      "url": "https://github.com/veer-shah-dev/Sentinel-AI",
       "startDate": "2026-01-01"
     },
     {
-      "name": "Bakery Inventory & Order Management System",
-      "description": "Engineered a command-line management system using C to efficiently handle bakery inventory, customer records, and dynamic order processing.",
+      "name": "Covemind",
+      "description": "Local-first desktop AI assistant for Windows (beta, formerly \"JARVIS\").",
       "highlights": [
-        "Implemented secure login authentication, file-based data persistence, and structured search functionalities to simulate real-world business operations."
+        "Chats with memory and helps with reminders, to-dos, files, web lookups and app control; asks permission before changing anything on the PC.",
+        "Multi-agent design: commander, memory, operator, refiner and security agents on a shared agent bus.",
+        "Python FastAPI backend with an Electron + React desktop app; ChromaDB memory; API keys kept in Windows Credential Manager."
       ],
-      "keywords": ["C", "File I/O", "CLI", "Structs"],
-      "startDate": "2025-01-01"
+      "keywords": [
+        "Python",
+        "FastAPI",
+        "Electron",
+        "React",
+        "ChromaDB"
+      ],
+      "url": "https://github.com/veer-shah-dev/Covemind",
+      "startDate": "2026-06-30"
     },
     {
-      "name": "Tic Tac Toe Game",
-      "description": "Developed a terminal-based, two-player game emphasizing fundamental programming concepts including control flow, dynamic input validation, and 2D arrays.",
-      "highlights": [
-        "Designed a clean ASCII-based interface with robust logic to accurately detect win conditions, draws, and invalid moves."
+      "name": "GreenRide",
+      "description": "Campus ride-sharing web app. Team project in progress; I lead the team.",
+      "keywords": [
+        "React",
+        "Node.js",
+        "MongoDB"
       ],
-      "keywords": ["C", "Algorithms", "2D Arrays", "CLI"],
-      "startDate": "2025-01-01"
+      "highlights": [
+        "Campus ride-sharing web app built with React, Node.js and MongoDB.",
+        "Team project in progress; I'm the team leader."
+      ]
     }
   ],
   "references": []
