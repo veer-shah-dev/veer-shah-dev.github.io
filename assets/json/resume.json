@@ -319,17 +319,24 @@
       "startDate": "2026-06-30"
     },
     {
-      "name": "GreenRide",
-      "description": "Campus ride-sharing web app. Team project in progress; I lead the team.",
+      "name": "GreenRide AI",
+      "description": "Free carpool web and Android app for LJ University students. Team project; I lead the team.",
       "keywords": [
         "React",
+        "TanStack Start",
+        "Capacitor",
         "Node.js",
-        "MongoDB"
+        "Express",
+        "TypeScript",
+        "MongoDB",
+        "Socket.IO"
       ],
       "highlights": [
-        "Campus ride-sharing web app built with React, Node.js and MongoDB.",
-        "Team project in progress; I'm the team leader."
-      ]
+        "Team leader and main contributor (142 of 210 commits as of Dec 2026).",
+        "Built the ride booking flow, live \"Ride now\" commute matching with Socket.IO, and admin two-factor login; made ID approval require a match with the university roster.",
+        "Full backend test suite passed 409 of 409 tests (Dec 2026)."
+      ],
+      "url": "https://greenride-ai.vercel.app"
     }
   ],
   "references": []
