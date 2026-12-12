@@ -30,7 +30,7 @@ I'm studying for a **B.Sc. in Information Technology** in the **Integrated M.Sc.
 
 **What I'm working on:**
 
-- **[Sentinel AI](/projects/3_sentinel_ai/)**: a computer-vision security system that watches a live webcam feed and raises alerts (work in progress).
+- **[Sentinel AI v1.0](/projects/3_sentinel_ai/)**: a computer-vision app that monitors a live camera or uploaded videos and saves alerts for human review. It started as a team project, and I took it further on my own.
 - **[Covemind](/projects/4_covemind/)**: my solo project, a local-first desktop AI assistant for Windows built with several cooperating agents (beta).
 - **[GreenRide AI](/projects/5_greenride/)**: a free carpool web and Android app for LJ University students; I lead the team.
 

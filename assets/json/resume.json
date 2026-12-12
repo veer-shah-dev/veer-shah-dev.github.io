@@ -283,19 +283,20 @@
   ],
   "projects": [
     {
-      "name": "Sentinel AI",
-      "description": "Computer-vision security system that watches a live webcam feed and raises alerts. Work in progress.",
+      "name": "Sentinel AI (v1.0)",
+      "description": "CPU-only app that monitors a live camera or uploaded videos, detects people, applies zone rules and saves alerts for human review.",
       "highlights": [
-        "Raises an alert when a person is detected on the live webcam feed (tested on a laptop webcam).",
-        "Code includes YOLOv8 weapon detection, MediaPipe eye-contact checks and camera-cover (tamper) detection; testing of these is in progress.",
-        "Alerts stream live to a Flask web dashboard using Server-Sent Events."
+        "Started as a team project at Innovation Village; I took it further alone, with AI-assisted coding, into v1.0.",
+        "Monitors a live camera (RTSP) or uploaded videos with pretrained YOLOv8n person detection and time-based zone rules; saves events with screenshots in SQLite for human review.",
+        "Ran a 30-minute physical webcam test with a deliberate outage; the same session recovered automatically and averaged 1.70 analysed frames/s."
       ],
       "keywords": [
         "Python",
+        "OpenCV",
+        "YOLOv8n",
         "Flask",
-        "YOLOv8",
-        "MediaPipe",
-        "OpenCV"
+        "SQLite",
+        "RTSP"
       ],
       "url": "https://github.com/veer-shah-dev/Sentinel-AI",
       "startDate": "2026-01-01"
