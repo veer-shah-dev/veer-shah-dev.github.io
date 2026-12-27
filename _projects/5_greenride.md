@@ -1,14 +1,14 @@
 ---
 layout: page
 title: GreenRide AI — Campus Carpooling
-description: A free carpool web and Android app for LJ University students. Team project that I lead.
+description: A free carpool web and Android app for LJ University students. Team project.
 img: assets/img/projects/greenride.jpg
 importance: 1
 category: Web Development
 giscus_comments: false
 ---
 
-**Status: in progress, live demo online.** Team project; I'm the team leader and the main contributor (142 of the 210 commits as of December 2026).
+**Status: in progress, live demo online.** Team project.
 
 [Live site](https://greenride-ai.vercel.app)
 

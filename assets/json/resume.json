@@ -4,7 +4,7 @@
     "label": "B.Sc. IT student (Integrated M.Sc. IT program) | Applied AI & Computer Vision",
     "image": "",
     "email": "veershah2706@gmail.com",
-    "summary": "B.Sc. IT student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in applied AI, computer vision and full-stack development. Building Sentinel AI (computer vision) and my solo project Covemind (a multi-agent desktop assistant), leading the GreenRide team, and co-author of a research paper presented at ICMOTARSS-2026.",
+    "summary": "B.Sc. IT student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in applied AI, computer vision and full-stack development. Building Sentinel AI (computer vision) and my solo project Covemind (a multi-agent desktop assistant), working on GreenRide AI with a team, and co-author of a research paper presented at ICMOTARSS-2026.",
     "location": {
       "city": "Ahmedabad",
       "region": "Gujarat",
@@ -120,7 +120,7 @@
       "title": "Tic Tech Toe '26",
       "date": "2026-04-05",
       "awarder": "IEEE Student Branch, DA-IICT (via Unstop)",
-      "summary": "Led a four-member team and submitted an idea and presentation in the online round. Certificate of Participation."
+      "summary": "Submitted an idea and presentation with a team in the online round. Certificate of Participation."
     },
     {
       "title": "Technofest 2026",
@@ -137,24 +137,24 @@
   ],
   "certificates": [
     {
-      "name": "C for Everyone: Programming Fundamentals",
+      "name": "C for Everyone, Part 1: Programming Fundamentals",
       "date": "2025-01-01",
-      "issuer": "University of California, Davis (Coursera)"
+      "issuer": "University of California, Santa Cruz (Coursera)"
     },
     {
       "name": "Oracle SQL Basics",
-      "date": "2025-01-01",
+      "date": "2025-02-01",
       "issuer": "LearnQuest (Coursera)"
     },
     {
       "name": "Introduction to Generative AI",
-      "date": "2025-01-01",
+      "date": "2025-03-01",
       "issuer": "Google Cloud"
     },
     {
-      "name": "Cybersecurity with Python",
-      "date": "2025-01-01",
-      "issuer": "Google"
+      "name": "Google Cybersecurity Professional Certificate (8 courses, including Automate Cybersecurity Tasks with Python)",
+      "date": "2026-03-01",
+      "issuer": "Google (Coursera)"
     },
     {
       "name": "Certificate Course in C Programming (scored 100%)",
@@ -321,7 +321,7 @@
     },
     {
       "name": "GreenRide AI",
-      "description": "Free carpool web and Android app for LJ University students. Team project; I lead the team.",
+      "description": "Free carpool web and Android app for LJ University students. Team project, live and still being improved.",
       "keywords": [
         "React",
         "TanStack Start",
@@ -333,7 +333,6 @@
         "Socket.IO"
       ],
       "highlights": [
-        "Team leader and main contributor (142 of 210 commits as of Dec 2026).",
         "Built the ride booking flow, live \"Ride now\" commute matching with Socket.IO, and admin two-factor login; made ID approval require a match with the university roster.",
         "Full backend test suite passed 409 of 409 tests (Dec 2026)."
       ],
