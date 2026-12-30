@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Veer Shah",
-    "label": "B.Sc. IT student (Integrated M.Sc. IT program) | Applied AI & Computer Vision",
+    "label": "B.Sc. IT (AI & ML) student (Integrated M.Sc. IT program)",
     "image": "",
     "email": "veershah2706@gmail.com",
-    "summary": "B.Sc. IT student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in applied AI, computer vision and full-stack development. Building Sentinel AI (computer vision) and my solo project Covemind (a multi-agent desktop assistant), working on GreenRide AI with a team, and co-author of a research paper presented at ICMOTARSS-2026.",
+    "summary": "B.Sc. IT (AI & ML) student in LJ University's Integrated M.Sc. IT program (CGPA 9.32/10; Rank 1 in my batch in Semesters 3 and 4). Interested in AI/ML and full-stack development. Building my solo project Covemind (a multi-agent desktop assistant) and Sentinel AI (a live-camera people detection app), working on GreenRide AI with a team, and co-author of a research paper presented at ICMOTARSS-2026.",
     "location": {
       "city": "Ahmedabad",
       "region": "Gujarat",
@@ -55,8 +55,8 @@
   "education": [
     {
       "institution": "LJ University",
-      "area": "Information Technology",
-      "studyType": "B.Sc. in Information Technology (Integrated M.Sc. IT program)",
+      "area": "Information Technology (AI & ML)",
+      "studyType": "B.Sc. in Information Technology (AI & ML), Integrated M.Sc. IT program",
       "startDate": "2024-06-01",
       "endDate": "2027-05-31",
       "score": "CGPA: 9.32 / 10",
